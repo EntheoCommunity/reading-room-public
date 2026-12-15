@@ -9,7 +9,7 @@ Set up as a gift by Christopher W ([@drasticstatic](https://github.com/drasticst
 
 [![Open the reading room](https://img.shields.io/badge/open-the_reading_room-853943?style=flat-square)](https://entheocommunity.github.io/reading-room-public/)
 ![Kind](https://img.shields.io/badge/Kind-public_room-721212?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--11--23-a0201c?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--15-a0201c?style=flat-square)
 ![For](https://img.shields.io/badge/For-visitors-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** EntheoCommunity › `reading-room-public` · public, served by GitHub Pages from `main` · twin of `reading-room` (private): only the paths an owner lists arrive here
@@ -17,7 +17,7 @@ Set up as a gift by Christopher W ([@drasticstatic](https://github.com/drasticst
 ## <img src="assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 
 1. <img src="assets/icons/eye.svg" width="16" height="16" alt=""> **Read it at [entheocommunity.github.io/reading-room-public](https://entheocommunity.github.io/reading-room-public/).** The front page lists every page that has been shared here, and shows the door to the members' room.
-2. <img src="assets/icons/circle-dashed.svg" width="16" height="16" alt=""> **Nothing has arrived yet** if this page and the front page are the only ones here. Nothing is listed, and nothing is waiting on anyone. EntheoCommunity is a place being kept: a foundation, and nothing more yet.
+2. <img src="assets/icons/circle-dashed.svg" width="16" height="16" alt=""> **Nothing has arrived yet** if this page and the front page are the only ones here. Nothing is listed, and nothing is waiting on anyone. EntheoCommunity is a home on GitHub offered to Entheo Community as a gift, and not yet answered. The community's own site is [entheo.community](https://www.entheo.community/).
 
 ## <img src="assets/icons/key-round.svg" width="24" height="24" alt=""> The members' room
 
@@ -56,4 +56,4 @@ A shared page is corrected in the private room it came from, and the next copy b
 front page or this `README.md`, open an [issue](../../issues) or a pull request against `main`; a person with the role
 merges it. Not on GitHub? One message to Christopher is enough.
 
-<sub>EntheoCommunity on GitHub · [profile](https://github.com/EntheoCommunity) · code MIT, words CC BY-SA 4.0 (`LICENSE`, `LICENSE-CONTENT`); the name on the door belongs to the person it is kept for. Icons: Lucide (ISC), see <code>assets/icons/LICENSE</code>. Kept by the drasticstatic lab.</sub>
+<sub>EntheoCommunity on GitHub · [profile](https://github.com/EntheoCommunity) · code MIT, words CC BY-SA 4.0 (`LICENSE`, `LICENSE-CONTENT`); the name on the door and the mark belong to Entheo Community. Icons: Lucide (ISC), see <code>assets/icons/LICENSE</code>. Offered by a member, with the drasticstatic lab.</sub>
