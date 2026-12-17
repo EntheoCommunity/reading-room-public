@@ -9,7 +9,7 @@ Set up as a gift by Christopher W ([@drasticstatic](https://github.com/drasticst
 
 [![Open the reading room](https://img.shields.io/badge/open-the_reading_room-853943?style=flat-square)](https://entheocommunity.github.io/reading-room-public/)
 ![Kind](https://img.shields.io/badge/Kind-public_room-721212?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--12--15-a0201c?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--15-384820?style=flat-square)
 ![For](https://img.shields.io/badge/For-visitors-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** EntheoCommunity › `reading-room-public` · public, served by GitHub Pages from `main` · twin of `reading-room` (private): only the paths an owner lists arrive here
