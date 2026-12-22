@@ -5,7 +5,7 @@
 
 *Only the pages an owner of this home has chosen to share.*
 
-Set up as a gift by Christopher W ([@drasticstatic](https://github.com/drasticstatic)). It is offered, and not yet answered: nothing here speaks for Entheo Community.
+Set up by a member, and looked after by Christopher W ([@drasticstatic](https://github.com/drasticstatic)): nothing here speaks for Entheo Community, and the community decides what stays.
 
 [![Open the reading room](https://img.shields.io/badge/open-the_reading_room-853943?style=flat-square)](https://entheocommunity.github.io/reading-room-public/)
 ![Kind](https://img.shields.io/badge/Kind-public_room-721212?style=flat-square)
@@ -17,7 +17,7 @@ Set up as a gift by Christopher W ([@drasticstatic](https://github.com/drasticst
 ## <img src="assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 
 1. <img src="assets/icons/eye.svg" width="16" height="16" alt=""> **Read it at [entheocommunity.github.io/reading-room-public](https://entheocommunity.github.io/reading-room-public/).** The front page lists every page that has been shared here, and shows the door to the members' room.
-2. <img src="assets/icons/circle-dashed.svg" width="16" height="16" alt=""> **Nothing has arrived yet** if this page and the front page are the only ones here. Nothing is listed, and nothing is waiting on anyone. EntheoCommunity is a home on GitHub offered to Entheo Community as a gift, and not yet answered. The community's own site is [entheo.community](https://www.entheo.community/).
+2. <img src="assets/icons/circle-dashed.svg" width="16" height="16" alt=""> **Nothing has arrived yet** if this page and the front page are the only ones here. Nothing is listed, and nothing is waiting on anyone. EntheoCommunity is a home on GitHub set up for Entheo Community by a member. The community's own site is [entheo.community](https://www.entheo.community/).
 
 ## <img src="assets/icons/key-round.svg" width="24" height="24" alt=""> The members' room
 
