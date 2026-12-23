@@ -7,6 +7,7 @@
 <meta name="description" content="The public reading room of EntheoCommunity on GitHub: only the pages an owner has chosen to share. Members read everything in the private room.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="/lexi/lexi.css">
 <style>
   :root { --bg:#fef6ff; --card:#ffffff; --ink:#2a0a2e; --soft:#6b3a70; --line:#edc9f2; --accent:#a0201c; --hot:#853943; --tint:#f0ffeb; }
   @media (prefers-color-scheme: dark) {
@@ -35,6 +36,12 @@
   .muted { color: var(--soft); font-size: .92rem; }
   footer { margin-top: 40px; color: var(--soft); font-size: .85rem; border-top: 1px solid var(--line); padding-top: 14px; }
   @media (prefers-reduced-motion: no-preference) { .card, ul.files li { transition: transform .15s ease; } .card:hover, ul.files li:hover { transform: translateY(-2px); } }
+  /* L.E.X.I.'s corner in this room's own colours. --leaf is the green of the community's mark, as the front site has it. */
+  :root { --room-link: var(--accent); --room-leaf: #548442; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --room-leaf: #a3c592; } }
+  :root[data-theme="dark"] { --room-leaf: #a3c592; }
+  #lexi { --ground: var(--bg); --surface: var(--card); --ink-soft: var(--soft); --accent: var(--hot); --accent-ink: var(--room-link); --rule: var(--line); --leaf: var(--room-leaf); --wash: var(--tint); --tone-deep: #721212; --header-h: 0rem; --font-display: "Helvetica Neue", Helvetica, Arial, sans-serif; --font-sans: var(--font-display); }
+  main { padding-bottom: 6rem; }
 </style>
 </head>
 <body>
@@ -134,5 +141,10 @@
   }).catch(function () { /* nothing shared yet: keep the message */ });
 })();
 </script>
+<!-- L.E.X.I.'s corner: the same companion as on the front site, from its files at this same address (/lexi/, written by
+     scripts/build-corner.mjs in entheocommunity.github.io; this markup is its corner.txt). Without JavaScript the bud is a
+     link to the Ask page. Until /lexi/lexi.css arrives, `hidden` keeps the corner off the page. -->
+<div id="lexi" hidden><div class="lexi"><a href="/ask/" class="lexi-bud" data-small="resting" aria-label="Ask L.E.X.I."><svg viewBox="0 0 64 64" class="bud" aria-hidden="true"><use href="/lexi/bud.svg#bud"></use></svg><span class="lexi-words"><span class="lexi-label">Ask L.E.X.I.</span></span></a></div></div>
+<script src="/lexi/lexi.js" defer></script>
 </body>
 </html>

@@ -47,6 +47,10 @@ front page reads to list them.
 
 `assets/icons/` holds the icons the private room's own pages name, so a shared page never shows a missing one.
 
+In its corner rests L.E.X.I., this home's helper, from the front site's own files at this same address (`/lexi/`, written by
+`scripts/build-corner.mjs` in `entheocommunity.github.io`). Its colours are in the page's own style block. Nothing typed is
+sent until Ask is pressed, and one thing is kept on the visitor's device: whether L.E.X.I. was left open.
+
 The front page is plain HTML with no build step. It works on a phone, follows your light or dark setting, and is
 served by GitHub Pages from `main`. `main` carries a deletion-only rule, because the automatic copy writes to it.
 
