@@ -8,6 +8,9 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="/lexi/lexi.css">
+<!-- Up and down, and the small bar at the foot (my-template patterns/up-and-down; the files are kept unchanged). -->
+<link rel="stylesheet" href="assets/nav/nav.css">
+<link rel="stylesheet" href="assets/nav/bar.css">
 <style>
   :root { --bg:#fef6ff; --card:#ffffff; --ink:#2a0a2e; --soft:#6b3a70; --line:#edc9f2; --accent:#a0201c; --hot:#853943; --tint:#f0ffeb; }
   @media (prefers-color-scheme: dark) {
@@ -42,6 +45,8 @@
   :root[data-theme="dark"] { --room-leaf: #a3c592; }
   #lexi { --ground: var(--bg); --surface: var(--card); --ink-soft: var(--soft); --accent: var(--hot); --accent-ink: var(--room-link); --rule: var(--line); --leaf: var(--room-leaf); --wash: var(--tint); --tone-deep: #721212; --header-h: 0rem; --font-display: "Helvetica Neue", Helvetica, Arial, sans-serif; --font-sans: var(--font-display); }
   main { padding-bottom: 6rem; }
+  /* The small bar at the foot, and the two round buttons in it: this room's own colors. */
+  :root { --nav-width: 860px; --cookie-size: 0px; --cookie-bg: var(--card); --cookie-ink: var(--ink); --cookie-muted: var(--soft); --cookie-rule: var(--line); --cookie-accent: var(--accent); --cookie-focus: var(--hot); --lexi-lift: var(--nav-foot); }
 </style>
 </head>
 <body>
@@ -86,6 +91,14 @@
     Code MIT, words CC BY-SA 4.0; the name on the door and the mark belong to Entheo Community. Icons: Lucide (ISC). Set up by a member, with the drasticstatic lab.
   </footer>
 </main>
+<nav class="foot-bar" aria-label="Always at hand">
+  <div class="foot-links">
+    <a href="https://entheocommunity.github.io/">Front page</a>
+    <a href="https://entheocommunity.github.io/changelog-astro-public/">AstroLog</a>
+    <a href="https://github.com/EntheoCommunity">On GitHub</a>
+  </div>
+</nav>
+<script src="assets/nav/nav.js" data-into=".foot-bar" data-line=".foot-bar"></script>
 <script>
 (function () {
   var box = document.getElementById('shared');
